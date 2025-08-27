@@ -1,2 +1,16 @@
-# DL_QR_Code
-• Developed a web-based tool using HTML, CSS, JavaScript, and XAMPP to generate QR codes for driving licenses. Enabled quick license verification by scanning the QR code, improving accessibility and reducing manual verification efforts. Implemented secure database storage using MySQL, ensuring efficient retrieval of license data. 
+﻿# RTO-Management-System
+Create a database rto in phpmyadmin and import rto.sql from database folder.
+
+
+- To get qr code image download composer and add its path to environment variable of your PC.
+
+## How to run this project:
+- Install Xampp.
+- locate htdocs folder inside xampp folder.
+- add all the files to htdocs folder.
+- start apache and MySql server.
+- open localhost/phpmyadmin in browser.
+- run sql query to create a database.
+- open localhost/(your_file_name) in browser.
+- This project will run on localhost server.
+
